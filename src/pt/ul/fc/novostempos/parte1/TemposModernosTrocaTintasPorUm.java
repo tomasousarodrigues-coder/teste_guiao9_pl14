@@ -39,18 +39,12 @@ public class TemposModernosTrocaTintasPorUm {
         TemposModernosTrocaTintasPorUm2.cheiosDeMentirasAlheiosAVerdade();
         // XXX: esta pausa só foi posta para testes. Tem de ficar a 0 antes de
         // publicar!
-        TemposModernosTrocaTintasPorUm2.todosOsQueAchamPoliticaCorrupcao(5000);
+        TemposModernosTrocaTintasPorUm2.todosOsQueAchamPoliticaCorrupcao(0);
         TemposModernosTrocaTintasPorUm2.metadeDelesAoDomingoNaoSaemNao();
     }
 
     public static void agoraQueFacilSemReceberPosicao() {
         System.out.println("Agora que fácil sem receber posição");
-        // Atencao: Esta espera serve para simular uma carga muito grande. E para apagar antes de correr a
-        // serio!
-        long fim = System.nanoTime() + 1000 * 10 * 1_000_000L;
-        while (System.nanoTime() < fim) {
-            // espera ativa
-        }
         TemposModernosTrocaTintasPorUm2.temposModernosTrocaTintasPorUmTostao();
     }
 }
