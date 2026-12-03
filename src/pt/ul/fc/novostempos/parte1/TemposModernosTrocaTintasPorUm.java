@@ -33,12 +33,9 @@ public class TemposModernosTrocaTintasPorUm {
     }
 
     public static void medoDeFalarOQueCurtoNaoEOpcao() {
-        // Removi o atraso de teste que estava aqui...
         System.out.println("Medo de falar o que curto não é opção");
         agoraQueFacilSemReceberPosicao();
         TemposModernosTrocaTintasPorUm2.cheiosDeMentirasAlheiosAVerdade();
-        // XXX: esta pausa só foi posta para testes. Tem de ficar a 0 antes de
-        // publicar!
         TemposModernosTrocaTintasPorUm2.todosOsQueAchamPoliticaCorrupcao(0);
         TemposModernosTrocaTintasPorUm2.metadeDelesAoDomingoNaoSaemNao();
     }
